@@ -17,13 +17,13 @@ Based in Bandung, Indonesia, I bridge applied exercise science and coaching prac
 
 | Repository | Focus | Stack |
 | :--- | :--- | :--- |
-| **[`performance-lab`](https://github.com/apipadil/performance-lab)** | Privacy-first local web app for athlete physical testing, protocol-aware longitudinal analytics (`MDC95`, paired Cohen's `dz`, IQR flags), and automated PDF/DOCX/PPTX/XLSX reporting (51 automated tests). | Python, Streamlit, pandas, Plotly, ReportLab, pytest |
+| **[`performance-lab`](https://github.com/apipadil/performance-lab)** | Privacy-first local web app for athlete physical testing, longitudinal sport science analytics (`MDC95`, `SWC`, Hedges' `gz`, Spearman `ρ`, empirical `TE`/`ICC`), PDF/DOCX/PPTX/XLSX reporting, and automated editorial MP4 / Blender 3D / Canva design-kit generation (61 automated tests). | Python, Streamlit, pandas, Plotly, ReportLab, FFmpeg, Blender `bpy`, pytest |
 
 ---
 
 ### Core Technical & Scientific Toolkit
-- **Sport Science & Coaching:** Physical Testing & Measurement, Longitudinal Periodisation, LTAD, Assisted Mobility Screening, Statistical Evaluation (`SEM`/`MDC95`, effect sizes, non-parametric tests).
-- **Digital & Data Tools:** Python (`pandas`, `Streamlit`, `Plotly`, `pytest`), Google Apps Script, Spreadsheets & Automated Dashboards, QGIS / GIS & Earth Observation fundamentals.
+- **Sport Science & Coaching:** Physical Testing & Measurement, Longitudinal Periodisation, LTAD, Assisted Mobility Screening, Statistical Evaluation (`SEM`/`MDC95`, `SWC`, `TE`/`ICC`, effect sizes, non-parametric tests).
+- **Digital & Data Tools:** Python (`pandas`, `Streamlit`, `Plotly`, `pytest`), Programmatic Motion Graphics (`FFmpeg`, `Blender bpy`, SVG/Canva Bulk Create pipelines), Google Apps Script, Spreadsheets & Automated Dashboards, QGIS / GIS & Earth Observation fundamentals.
 
 ---
 
